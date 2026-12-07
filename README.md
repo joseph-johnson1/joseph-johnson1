@@ -1,16 +1,13 @@
-## Hi there 👋
+# Joe Johnson
 
-<!--
-**joseph-johnson1/joseph-johnson1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at [Salient](https://www.trysalient.com), where we build AI voice agents for lenders.
 
-Here are some ideas to get you started:
+## What I like building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Agent tooling.** Workflows that let Claude Code and Codex do real work: research, reviews, reports.
+- **Private, local AI.** Speech-to-text and small language models running on a laptop, with no data leaving it.
+- **Tools that remove busywork.** Small scripts and dashboards that save a few minutes every day.
+
+## Projects
+
+Coming soon. Side projects will show up in the pinned repos below.
